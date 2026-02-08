@@ -1,0 +1,2 @@
+model,batch_size,num_prompts,num_batches,num_steps,guidance_scale,model_load_time,latency_per_img_mean,latency_per_img_std,latency_per_batch_mean,latency_per_batch_std,throughput_mean,throughput_std,peak_memory_gb,timestamp
+sdxl_turbo,8,8,1,10,0.0,4.23051243647933,1.5644545746811975,0.002469034996641509,12.51563659744958,0.019752279973132073,0.6392019996006205,0.0010094719408601017,37.302595584,2026-01-31T13:32:38.556208

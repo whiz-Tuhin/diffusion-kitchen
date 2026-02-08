@@ -1,0 +1,206 @@
+Model,Steps,Guidance Scale,Prompt Index,Prompt,Latency (s),ImageReward (raw),Accuracy (sigmoid),Image Path
+sd1-5,5,1.0,0,A futuristic city with flying cars and neon lights,0.37870240211486816,-1.797576904296875,14.214628279613084,generated_images_pareto/sd1-5/steps5_cfg1.0/prompt_0.png
+sd1-5,5,1.0,1,A portrait of a warrior with glowing eyes,0.27329492568969727,-2.2773523330688477,9.301608056354576,generated_images_pareto/sd1-5/steps5_cfg1.0/prompt_1.png
+sd1-5,5,1.0,2,A serene landscape with a mountain lake at sunset,0.2696034908294678,-2.273566961288452,9.333592236824687,generated_images_pareto/sd1-5/steps5_cfg1.0/prompt_2.png
+sd1-5,5,1.0,3,A cute astronaut cat floating in space,0.26857566833496094,-2.2847657203674316,9.239254105045273,generated_images_pareto/sd1-5/steps5_cfg1.0/prompt_3.png
+sd1-5,5,1.0,4,A delicious plate of sushi with intricate details,0.2685253620147705,-2.2838006019592285,9.247350401723278,generated_images_pareto/sd1-5/steps5_cfg1.0/prompt_4.png
+sd1-5,10,1.0,0,A futuristic city with flying cars and neon lights,0.4177231788635254,-1.3642512559890747,20.355023049903195,generated_images_pareto/sd1-5/steps10_cfg1.0/prompt_0.png
+sd1-5,10,1.0,1,A portrait of a warrior with glowing eyes,0.41019749641418457,-2.101793050765991,10.892266826777583,generated_images_pareto/sd1-5/steps10_cfg1.0/prompt_1.png
+sd1-5,10,1.0,2,A serene landscape with a mountain lake at sunset,0.4106597900390625,-1.7692296504974365,14.563815557710486,generated_images_pareto/sd1-5/steps10_cfg1.0/prompt_2.png
+sd1-5,10,1.0,3,A cute astronaut cat floating in space,0.4104435443878174,-2.285271167755127,9.23501649051479,generated_images_pareto/sd1-5/steps10_cfg1.0/prompt_3.png
+sd1-5,10,1.0,4,A delicious plate of sushi with intricate details,0.4105520248413086,-2.169804573059082,10.24950093293847,generated_images_pareto/sd1-5/steps10_cfg1.0/prompt_4.png
+sd1-5,15,1.0,0,A futuristic city with flying cars and neon lights,0.5599479675292969,-1.3282631635665894,20.94468034488725,generated_images_pareto/sd1-5/steps15_cfg1.0/prompt_0.png
+sd1-5,15,1.0,1,A portrait of a warrior with glowing eyes,0.5548968315124512,-1.9180084466934204,12.808381501793356,generated_images_pareto/sd1-5/steps15_cfg1.0/prompt_1.png
+sd1-5,15,1.0,2,A serene landscape with a mountain lake at sunset,0.552908182144165,-1.7928894758224487,14.271883053667157,generated_images_pareto/sd1-5/steps15_cfg1.0/prompt_2.png
+sd1-5,15,1.0,3,A cute astronaut cat floating in space,0.5549736022949219,-2.285212516784668,9.235508124157759,generated_images_pareto/sd1-5/steps15_cfg1.0/prompt_3.png
+sd1-5,15,1.0,4,A delicious plate of sushi with intricate details,0.5527799129486084,-2.215367078781128,9.837898305382206,generated_images_pareto/sd1-5/steps15_cfg1.0/prompt_4.png
+sd1-5,20,1.0,0,A futuristic city with flying cars and neon lights,0.7110323905944824,-1.3384422063827515,20.776635387638585,generated_images_pareto/sd1-5/steps20_cfg1.0/prompt_0.png
+sd1-5,20,1.0,1,A portrait of a warrior with glowing eyes,0.7009968757629395,-1.424865484237671,19.389996214397947,generated_images_pareto/sd1-5/steps20_cfg1.0/prompt_1.png
+sd1-5,20,1.0,2,A serene landscape with a mountain lake at sunset,0.7030699253082275,-1.660162329673767,15.97402073199863,generated_images_pareto/sd1-5/steps20_cfg1.0/prompt_2.png
+sd1-5,20,1.0,3,A cute astronaut cat floating in space,0.6996562480926514,-2.2850892543792725,9.236541430835405,generated_images_pareto/sd1-5/steps20_cfg1.0/prompt_3.png
+sd1-5,20,1.0,4,A delicious plate of sushi with intricate details,0.7027535438537598,-2.1730141639709473,10.220013622045899,generated_images_pareto/sd1-5/steps20_cfg1.0/prompt_4.png
+sd1-5,30,1.0,0,A futuristic city with flying cars and neon lights,0.9958984851837158,-1.454849362373352,18.92563661530737,generated_images_pareto/sd1-5/steps30_cfg1.0/prompt_0.png
+sd1-5,30,1.0,1,A portrait of a warrior with glowing eyes,0.9928231239318848,-1.5458519458770752,17.568618372827675,generated_images_pareto/sd1-5/steps30_cfg1.0/prompt_1.png
+sd1-5,30,1.0,2,A serene landscape with a mountain lake at sunset,0.9885909557342529,-1.6202458143234253,16.51709721811937,generated_images_pareto/sd1-5/steps30_cfg1.0/prompt_2.png
+sd1-5,30,1.0,3,A cute astronaut cat floating in space,0.9910054206848145,-2.285217046737671,9.23547015161588,generated_images_pareto/sd1-5/steps30_cfg1.0/prompt_3.png
+sd1-5,30,1.0,4,A delicious plate of sushi with intricate details,0.9873776435852051,-2.1526787281036377,10.408117128271442,generated_images_pareto/sd1-5/steps30_cfg1.0/prompt_4.png
+sd1-5,50,1.0,0,A futuristic city with flying cars and neon lights,1.5585215091705322,-1.44890296459198,19.01704582495561,generated_images_pareto/sd1-5/steps50_cfg1.0/prompt_0.png
+sd1-5,50,1.0,1,A portrait of a warrior with glowing eyes,1.5531232357025146,-1.5693742036819458,17.230562224722345,generated_images_pareto/sd1-5/steps50_cfg1.0/prompt_1.png
+sd1-5,50,1.0,2,A serene landscape with a mountain lake at sunset,1.555016279220581,-1.2140791416168213,22.898008976621043,generated_images_pareto/sd1-5/steps50_cfg1.0/prompt_2.png
+sd1-5,50,1.0,3,A cute astronaut cat floating in space,1.5547990798950195,-2.284757137298584,9.239326079616028,generated_images_pareto/sd1-5/steps50_cfg1.0/prompt_3.png
+sd1-5,50,1.0,4,A delicious plate of sushi with intricate details,1.5536653995513916,-2.19258975982666,10.04179075979335,generated_images_pareto/sd1-5/steps50_cfg1.0/prompt_4.png
+sd1-5,5,7.5,0,A futuristic city with flying cars and neon lights,0.3299245834350586,-0.27587980031967163,43.1464186002578,generated_images_pareto/sd1-5/steps5_cfg7.5/prompt_0.png
+sd1-5,5,7.5,1,A portrait of a warrior with glowing eyes,0.3260772228240967,-0.5820844769477844,35.84530967174064,generated_images_pareto/sd1-5/steps5_cfg7.5/prompt_1.png
+sd1-5,5,7.5,2,A serene landscape with a mountain lake at sunset,0.3257579803466797,0.8923972249031067,70.93846277949011,generated_images_pareto/sd1-5/steps5_cfg7.5/prompt_2.png
+sd1-5,5,7.5,3,A cute astronaut cat floating in space,0.3287055492401123,-2.218898057937622,9.806622707874222,generated_images_pareto/sd1-5/steps5_cfg7.5/prompt_3.png
+sd1-5,5,7.5,4,A delicious plate of sushi with intricate details,0.32564306259155273,-2.2532949447631836,9.506562843306833,generated_images_pareto/sd1-5/steps5_cfg7.5/prompt_4.png
+sd1-5,10,7.5,0,A futuristic city with flying cars and neon lights,0.5188872814178467,1.6384150981903076,83.73191641821052,generated_images_pareto/sd1-5/steps10_cfg7.5/prompt_0.png
+sd1-5,10,7.5,1,A portrait of a warrior with glowing eyes,0.5133135318756104,-1.1558752059936523,23.941758944901967,generated_images_pareto/sd1-5/steps10_cfg7.5/prompt_1.png
+sd1-5,10,7.5,2,A serene landscape with a mountain lake at sunset,0.5139505863189697,1.34998619556427,79.41273713335885,generated_images_pareto/sd1-5/steps10_cfg7.5/prompt_2.png
+sd1-5,10,7.5,3,A cute astronaut cat floating in space,0.5151314735412598,-1.8586311340332031,13.486268422068248,generated_images_pareto/sd1-5/steps10_cfg7.5/prompt_3.png
+sd1-5,10,7.5,4,A delicious plate of sushi with intricate details,0.5147044658660889,-1.001100778579712,26.87250502199915,generated_images_pareto/sd1-5/steps10_cfg7.5/prompt_4.png
+sd1-5,15,7.5,0,A futuristic city with flying cars and neon lights,0.7064435482025146,0.31118831038475037,57.71752876855233,generated_images_pareto/sd1-5/steps15_cfg7.5/prompt_0.png
+sd1-5,15,7.5,1,A portrait of a warrior with glowing eyes,0.703709602355957,0.32623109221458435,58.08420619414384,generated_images_pareto/sd1-5/steps15_cfg7.5/prompt_1.png
+sd1-5,15,7.5,2,A serene landscape with a mountain lake at sunset,0.704287052154541,0.8246433138847351,69.52210968450817,generated_images_pareto/sd1-5/steps15_cfg7.5/prompt_2.png
+sd1-5,15,7.5,3,A cute astronaut cat floating in space,0.7043635845184326,-0.9666974544525146,27.5539258755714,generated_images_pareto/sd1-5/steps15_cfg7.5/prompt_3.png
+sd1-5,15,7.5,4,A delicious plate of sushi with intricate details,0.7052805423736572,-1.3284738063812256,20.941192759061035,generated_images_pareto/sd1-5/steps15_cfg7.5/prompt_4.png
+sd1-5,20,7.5,0,A futuristic city with flying cars and neon lights,0.901176929473877,1.522416114807129,82.08939902776467,generated_images_pareto/sd1-5/steps20_cfg7.5/prompt_0.png
+sd1-5,20,7.5,1,A portrait of a warrior with glowing eyes,0.8930931091308594,-0.10365311801433563,47.41098965521534,generated_images_pareto/sd1-5/steps20_cfg7.5/prompt_1.png
+sd1-5,20,7.5,2,A serene landscape with a mountain lake at sunset,0.8931150436401367,1.3574113845825195,79.53386577692334,generated_images_pareto/sd1-5/steps20_cfg7.5/prompt_2.png
+sd1-5,20,7.5,3,A cute astronaut cat floating in space,0.8959760665893555,-0.813817024230957,30.707770796525086,generated_images_pareto/sd1-5/steps20_cfg7.5/prompt_3.png
+sd1-5,20,7.5,4,A delicious plate of sushi with intricate details,0.8958492279052734,-0.7476173043251038,32.134069978421635,generated_images_pareto/sd1-5/steps20_cfg7.5/prompt_4.png
+sd1-5,30,7.5,0,A futuristic city with flying cars and neon lights,1.2799618244171143,1.7609729766845703,85.33314767815193,generated_images_pareto/sd1-5/steps30_cfg7.5/prompt_0.png
+sd1-5,30,7.5,1,A portrait of a warrior with glowing eyes,1.277329683303833,-0.0891958475112915,47.77158103940562,generated_images_pareto/sd1-5/steps30_cfg7.5/prompt_1.png
+sd1-5,30,7.5,2,A serene landscape with a mountain lake at sunset,1.278801441192627,1.3685051202774048,79.71385258903211,generated_images_pareto/sd1-5/steps30_cfg7.5/prompt_2.png
+sd1-5,30,7.5,3,A cute astronaut cat floating in space,1.2804791927337646,-0.1854657530784607,45.3766013785895,generated_images_pareto/sd1-5/steps30_cfg7.5/prompt_3.png
+sd1-5,30,7.5,4,A delicious plate of sushi with intricate details,1.2799911499023438,0.006576362531632185,50.164408470755646,generated_images_pareto/sd1-5/steps30_cfg7.5/prompt_4.png
+sd1-5,50,7.5,0,A futuristic city with flying cars and neon lights,2.0650510787963867,-0.17290188372135162,45.688189378919844,generated_images_pareto/sd1-5/steps50_cfg7.5/prompt_0.png
+sd1-5,50,7.5,1,A portrait of a warrior with glowing eyes,2.0397756099700928,0.8395692110061646,69.83744791050661,generated_images_pareto/sd1-5/steps50_cfg7.5/prompt_1.png
+sd1-5,50,7.5,2,A serene landscape with a mountain lake at sunset,2.0431156158447266,1.2129080295562744,77.08130868768359,generated_images_pareto/sd1-5/steps50_cfg7.5/prompt_2.png
+sd1-5,50,7.5,3,A cute astronaut cat floating in space,2.0433907508850098,-1.9005565643310547,13.004549523475308,generated_images_pareto/sd1-5/steps50_cfg7.5/prompt_3.png
+sd1-5,50,7.5,4,A delicious plate of sushi with intricate details,2.0444300174713135,-0.14420408010482788,46.40113231982402,generated_images_pareto/sd1-5/steps50_cfg7.5/prompt_4.png
+sd2-1,5,1.0,0,A futuristic city with flying cars and neon lights,0.24518990516662598,-1.590009093284607,16.938261757644295,generated_images_pareto/sd2-1/steps5_cfg1.0/prompt_0.png
+sd2-1,5,1.0,1,A portrait of a warrior with glowing eyes,0.2438347339630127,-2.2793939113616943,9.284398772001097,generated_images_pareto/sd2-1/steps5_cfg1.0/prompt_1.png
+sd2-1,5,1.0,2,A serene landscape with a mountain lake at sunset,0.24326705932617188,-2.1629767417907715,10.312480692701484,generated_images_pareto/sd2-1/steps5_cfg1.0/prompt_2.png
+sd2-1,5,1.0,3,A cute astronaut cat floating in space,0.24335503578186035,-2.2827930450439453,9.255809509137922,generated_images_pareto/sd2-1/steps5_cfg1.0/prompt_3.png
+sd2-1,5,1.0,4,A delicious plate of sushi with intricate details,0.24353790283203125,-2.2702646255493164,9.361575585652739,generated_images_pareto/sd2-1/steps5_cfg1.0/prompt_4.png
+sd2-1,10,1.0,0,A futuristic city with flying cars and neon lights,0.38494133949279785,-0.6261146664619446,34.839204655152294,generated_images_pareto/sd2-1/steps10_cfg1.0/prompt_0.png
+sd2-1,10,1.0,1,A portrait of a warrior with glowing eyes,0.3777949810028076,-1.338796854019165,20.770798510409826,generated_images_pareto/sd2-1/steps10_cfg1.0/prompt_1.png
+sd2-1,10,1.0,2,A serene landscape with a mountain lake at sunset,0.37868571281433105,-1.4182636737823486,19.493392908415398,generated_images_pareto/sd2-1/steps10_cfg1.0/prompt_2.png
+sd2-1,10,1.0,3,A cute astronaut cat floating in space,0.378248929977417,-2.253636598587036,9.50362406510564,generated_images_pareto/sd2-1/steps10_cfg1.0/prompt_3.png
+sd2-1,10,1.0,4,A delicious plate of sushi with intricate details,0.3794434070587158,-2.2037742137908936,9.941207509854538,generated_images_pareto/sd2-1/steps10_cfg1.0/prompt_4.png
+sd2-1,15,1.0,0,A futuristic city with flying cars and neon lights,0.5214962959289551,-0.11572764068841934,47.11003367904584,generated_images_pareto/sd2-1/steps15_cfg1.0/prompt_0.png
+sd2-1,15,1.0,1,A portrait of a warrior with glowing eyes,0.5155041217803955,-0.8794807195663452,29.328539812616444,generated_images_pareto/sd2-1/steps15_cfg1.0/prompt_1.png
+sd2-1,15,1.0,2,A serene landscape with a mountain lake at sunset,0.5150134563446045,-1.1809089183807373,23.488880964983252,generated_images_pareto/sd2-1/steps15_cfg1.0/prompt_2.png
+sd2-1,15,1.0,3,A cute astronaut cat floating in space,0.5276939868927002,-2.0239224433898926,11.671401059367748,generated_images_pareto/sd2-1/steps15_cfg1.0/prompt_3.png
+sd2-1,15,1.0,4,A delicious plate of sushi with intricate details,0.521306037902832,-2.176893472671509,10.184473810150202,generated_images_pareto/sd2-1/steps15_cfg1.0/prompt_4.png
+sd2-1,20,1.0,0,A futuristic city with flying cars and neon lights,0.6575980186462402,-0.650774359703064,34.281505835944955,generated_images_pareto/sd2-1/steps20_cfg1.0/prompt_0.png
+sd2-1,20,1.0,1,A portrait of a warrior with glowing eyes,0.6525125503540039,-0.6384445428848267,34.55982371870899,generated_images_pareto/sd2-1/steps20_cfg1.0/prompt_1.png
+sd2-1,20,1.0,2,A serene landscape with a mountain lake at sunset,0.6529319286346436,-1.0164546966552734,26.571855769103205,generated_images_pareto/sd2-1/steps20_cfg1.0/prompt_2.png
+sd2-1,20,1.0,3,A cute astronaut cat floating in space,0.6516857147216797,-2.0420072078704834,11.486250319991752,generated_images_pareto/sd2-1/steps20_cfg1.0/prompt_3.png
+sd2-1,20,1.0,4,A delicious plate of sushi with intricate details,0.6516814231872559,-1.8455305099487305,13.639852088771999,generated_images_pareto/sd2-1/steps20_cfg1.0/prompt_4.png
+sd2-1,30,1.0,0,A futuristic city with flying cars and neon lights,0.9296610355377197,-0.3748916685581207,40.73595529161266,generated_images_pareto/sd2-1/steps30_cfg1.0/prompt_0.png
+sd2-1,30,1.0,1,A portrait of a warrior with glowing eyes,0.9240117073059082,-0.5837987065315247,35.80589805389672,generated_images_pareto/sd2-1/steps30_cfg1.0/prompt_1.png
+sd2-1,30,1.0,2,A serene landscape with a mountain lake at sunset,0.9232475757598877,-0.9601143002510071,27.685531064474613,generated_images_pareto/sd2-1/steps30_cfg1.0/prompt_2.png
+sd2-1,30,1.0,3,A cute astronaut cat floating in space,0.9222736358642578,-2.1751785278320312,10.20017153481046,generated_images_pareto/sd2-1/steps30_cfg1.0/prompt_3.png
+sd2-1,30,1.0,4,A delicious plate of sushi with intricate details,0.9227571487426758,-1.8406469821929932,13.697479309929282,generated_images_pareto/sd2-1/steps30_cfg1.0/prompt_4.png
+sd2-1,50,1.0,0,A futuristic city with flying cars and neon lights,1.4735546112060547,-1.4675929546356201,18.730874872566837,generated_images_pareto/sd2-1/steps50_cfg1.0/prompt_0.png
+sd2-1,50,1.0,1,A portrait of a warrior with glowing eyes,1.4686450958251953,-0.26867082715034485,43.323343408558,generated_images_pareto/sd2-1/steps50_cfg1.0/prompt_1.png
+sd2-1,50,1.0,2,A serene landscape with a mountain lake at sunset,1.4673447608947754,-0.9287760257720947,28.31730983058462,generated_images_pareto/sd2-1/steps50_cfg1.0/prompt_2.png
+sd2-1,50,1.0,3,A cute astronaut cat floating in space,1.4681131839752197,-2.165879964828491,10.285659681742823,generated_images_pareto/sd2-1/steps50_cfg1.0/prompt_3.png
+sd2-1,50,1.0,4,A delicious plate of sushi with intricate details,1.4722580909729004,-1.6691206693649292,15.854145166091088,generated_images_pareto/sd2-1/steps50_cfg1.0/prompt_4.png
+sd2-1,5,7.5,0,A futuristic city with flying cars and neon lights,0.3033285140991211,1.6189496517181396,83.46502230015791,generated_images_pareto/sd2-1/steps5_cfg7.5/prompt_0.png
+sd2-1,5,7.5,1,A portrait of a warrior with glowing eyes,0.29915738105773926,1.2642074823379517,77.97495520446112,generated_images_pareto/sd2-1/steps5_cfg7.5/prompt_1.png
+sd2-1,5,7.5,2,A serene landscape with a mountain lake at sunset,0.2991352081298828,-0.41126763820648193,39.86082042751321,generated_images_pareto/sd2-1/steps5_cfg7.5/prompt_2.png
+sd2-1,5,7.5,3,A cute astronaut cat floating in space,0.2994518280029297,-2.13785719871521,10.547138592100673,generated_images_pareto/sd2-1/steps5_cfg7.5/prompt_3.png
+sd2-1,5,7.5,4,A delicious plate of sushi with intricate details,0.2992973327636719,-1.479597568511963,18.548821188662245,generated_images_pareto/sd2-1/steps5_cfg7.5/prompt_4.png
+sd2-1,10,7.5,0,A futuristic city with flying cars and neon lights,0.4790337085723877,1.7549036741256714,85.2570231750617,generated_images_pareto/sd2-1/steps10_cfg7.5/prompt_0.png
+sd2-1,10,7.5,1,A portrait of a warrior with glowing eyes,0.4745168685913086,1.5004963874816895,81.7648498954922,generated_images_pareto/sd2-1/steps10_cfg7.5/prompt_1.png
+sd2-1,10,7.5,2,A serene landscape with a mountain lake at sunset,0.4752376079559326,0.0517921969294548,51.29451556537745,generated_images_pareto/sd2-1/steps10_cfg7.5/prompt_2.png
+sd2-1,10,7.5,3,A cute astronaut cat floating in space,0.47460222244262695,-1.8228909969329834,13.908733772913374,generated_images_pareto/sd2-1/steps10_cfg7.5/prompt_3.png
+sd2-1,10,7.5,4,A delicious plate of sushi with intricate details,0.47609853744506836,-1.000512719154358,26.884062660902476,generated_images_pareto/sd2-1/steps10_cfg7.5/prompt_4.png
+sd2-1,15,7.5,0,A futuristic city with flying cars and neon lights,0.6561763286590576,1.7552553415298462,85.26144288344533,generated_images_pareto/sd2-1/steps15_cfg7.5/prompt_0.png
+sd2-1,15,7.5,1,A portrait of a warrior with glowing eyes,0.652698278427124,1.543994665145874,82.4044681823809,generated_images_pareto/sd2-1/steps15_cfg7.5/prompt_1.png
+sd2-1,15,7.5,2,A serene landscape with a mountain lake at sunset,0.6530637741088867,0.4520076811313629,61.11164719584757,generated_images_pareto/sd2-1/steps15_cfg7.5/prompt_2.png
+sd2-1,15,7.5,3,A cute astronaut cat floating in space,0.6519105434417725,0.04299463331699371,51.07470028595443,generated_images_pareto/sd2-1/steps15_cfg7.5/prompt_3.png
+sd2-1,15,7.5,4,A delicious plate of sushi with intricate details,0.6525583267211914,0.12873272597789764,53.21388097450336,generated_images_pareto/sd2-1/steps15_cfg7.5/prompt_4.png
+sd2-1,20,7.5,0,A futuristic city with flying cars and neon lights,0.8330996036529541,1.561247706413269,82.65323178309981,generated_images_pareto/sd2-1/steps20_cfg7.5/prompt_0.png
+sd2-1,20,7.5,1,A portrait of a warrior with glowing eyes,0.8334145545959473,1.8426024913787842,86.32562088580806,generated_images_pareto/sd2-1/steps20_cfg7.5/prompt_1.png
+sd2-1,20,7.5,2,A serene landscape with a mountain lake at sunset,0.8265461921691895,0.7036582827568054,66.89983609077206,generated_images_pareto/sd2-1/steps20_cfg7.5/prompt_2.png
+sd2-1,20,7.5,3,A cute astronaut cat floating in space,0.8262298107147217,1.1588642597198486,76.11262836665142,generated_images_pareto/sd2-1/steps20_cfg7.5/prompt_3.png
+sd2-1,20,7.5,4,A delicious plate of sushi with intricate details,0.8313090801239014,-0.017529746517539024,49.56176755911479,generated_images_pareto/sd2-1/steps20_cfg7.5/prompt_4.png
+sd2-1,30,7.5,0,A futuristic city with flying cars and neon lights,1.1871120929718018,1.7178854942321777,84.78562741138516,generated_images_pareto/sd2-1/steps30_cfg7.5/prompt_0.png
+sd2-1,30,7.5,1,A portrait of a warrior with glowing eyes,1.1842889785766602,1.8568329811096191,86.49273789711364,generated_images_pareto/sd2-1/steps30_cfg7.5/prompt_1.png
+sd2-1,30,7.5,2,A serene landscape with a mountain lake at sunset,1.1842713356018066,0.3083339035511017,57.64785338810663,generated_images_pareto/sd2-1/steps30_cfg7.5/prompt_2.png
+sd2-1,30,7.5,3,A cute astronaut cat floating in space,1.1886482238769531,0.30836963653564453,57.64872581023426,generated_images_pareto/sd2-1/steps30_cfg7.5/prompt_3.png
+sd2-1,30,7.5,4,A delicious plate of sushi with intricate details,1.1897873878479004,-0.0577559731900692,48.55650191063087,generated_images_pareto/sd2-1/steps30_cfg7.5/prompt_4.png
+sd2-1,50,7.5,0,A futuristic city with flying cars and neon lights,1.891871452331543,1.6962491273880005,84.50442142296374,generated_images_pareto/sd2-1/steps50_cfg7.5/prompt_0.png
+sd2-1,50,7.5,1,A portrait of a warrior with glowing eyes,1.8922502994537354,1.8831323385238647,86.79704992072142,generated_images_pareto/sd2-1/steps50_cfg7.5/prompt_1.png
+sd2-1,50,7.5,2,A serene landscape with a mountain lake at sunset,1.895033597946167,0.4096423387527466,60.100211529084945,generated_images_pareto/sd2-1/steps50_cfg7.5/prompt_2.png
+sd2-1,50,7.5,3,A cute astronaut cat floating in space,1.8957099914550781,1.5032521486282349,81.80590217577188,generated_images_pareto/sd2-1/steps50_cfg7.5/prompt_3.png
+sd2-1,50,7.5,4,A delicious plate of sushi with intricate details,1.898085117340088,-0.4725664258003235,38.40089851978401,generated_images_pareto/sd2-1/steps50_cfg7.5/prompt_4.png
+sdxl-base,5,1.0,0,A futuristic city with flying cars and neon lights,1.0169262886047363,-2.2804830074310303,9.275230037880162,generated_images_pareto/sdxl-base/steps5_cfg1.0/prompt_0.png
+sdxl-base,5,1.0,1,A portrait of a warrior with glowing eyes,0.9941329956054688,-2.2822470664978027,9.260396262914076,generated_images_pareto/sdxl-base/steps5_cfg1.0/prompt_1.png
+sdxl-base,5,1.0,2,A serene landscape with a mountain lake at sunset,0.9950871467590332,-2.280731678009033,9.273137703998383,generated_images_pareto/sdxl-base/steps5_cfg1.0/prompt_2.png
+sdxl-base,5,1.0,3,A cute astronaut cat floating in space,0.9949870109558105,-2.285095453262329,9.23648946322289,generated_images_pareto/sdxl-base/steps5_cfg1.0/prompt_3.png
+sdxl-base,5,1.0,4,A delicious plate of sushi with intricate details,0.9960911273956299,-2.2829535007476807,9.254461912230294,generated_images_pareto/sdxl-base/steps5_cfg1.0/prompt_4.png
+sdxl-base,10,1.0,0,A futuristic city with flying cars and neon lights,1.5308327674865723,-2.268087148666382,9.380068235687855,generated_images_pareto/sdxl-base/steps10_cfg1.0/prompt_0.png
+sdxl-base,10,1.0,1,A portrait of a warrior with glowing eyes,1.5320470333099365,-2.2770373821258545,9.304265451906103,generated_images_pareto/sdxl-base/steps10_cfg1.0/prompt_1.png
+sdxl-base,10,1.0,2,A serene landscape with a mountain lake at sunset,1.5315320491790771,-2.2835471630096436,9.24947753569169,generated_images_pareto/sdxl-base/steps10_cfg1.0/prompt_2.png
+sdxl-base,10,1.0,3,A cute astronaut cat floating in space,1.5333893299102783,-2.2849018573760986,9.238112575721004,generated_images_pareto/sdxl-base/steps10_cfg1.0/prompt_3.png
+sdxl-base,10,1.0,4,A delicious plate of sushi with intricate details,1.5327210426330566,-2.2816002368927,9.265832905490733,generated_images_pareto/sdxl-base/steps10_cfg1.0/prompt_4.png
+sdxl-base,15,1.0,0,A futuristic city with flying cars and neon lights,2.0690805912017822,-2.2177343368530273,9.816920548216364,generated_images_pareto/sdxl-base/steps15_cfg1.0/prompt_0.png
+sdxl-base,15,1.0,1,A portrait of a warrior with glowing eyes,2.0691256523132324,-2.2788450717926025,9.28902235046566,generated_images_pareto/sdxl-base/steps15_cfg1.0/prompt_1.png
+sdxl-base,15,1.0,2,A serene landscape with a mountain lake at sunset,2.0722334384918213,-2.2331769466400146,9.68104983667729,generated_images_pareto/sdxl-base/steps15_cfg1.0/prompt_2.png
+sdxl-base,15,1.0,3,A cute astronaut cat floating in space,2.07513689994812,-2.282914161682129,9.254792287441244,generated_images_pareto/sdxl-base/steps15_cfg1.0/prompt_3.png
+sdxl-base,15,1.0,4,A delicious plate of sushi with intricate details,2.076192855834961,-2.2825944423675537,9.257477729731885,generated_images_pareto/sdxl-base/steps15_cfg1.0/prompt_4.png
+sdxl-base,20,1.0,0,A futuristic city with flying cars and neon lights,2.6085774898529053,-2.1108241081237793,10.804921802575743,generated_images_pareto/sdxl-base/steps20_cfg1.0/prompt_0.png
+sdxl-base,20,1.0,1,A portrait of a warrior with glowing eyes,2.6127426624298096,-2.1495168209075928,10.437638301102632,generated_images_pareto/sdxl-base/steps20_cfg1.0/prompt_1.png
+sdxl-base,20,1.0,2,A serene landscape with a mountain lake at sunset,2.6134026050567627,-1.2812762260437012,21.733305997966706,generated_images_pareto/sdxl-base/steps20_cfg1.0/prompt_2.png
+sdxl-base,20,1.0,3,A cute astronaut cat floating in space,2.617150068283081,-2.2074062824249268,9.908737127275776,generated_images_pareto/sdxl-base/steps20_cfg1.0/prompt_3.png
+sdxl-base,20,1.0,4,A delicious plate of sushi with intricate details,2.6164801120758057,-2.282965660095215,9.254359798398708,generated_images_pareto/sdxl-base/steps20_cfg1.0/prompt_4.png
+sdxl-base,30,1.0,0,A futuristic city with flying cars and neon lights,3.6877429485321045,-2.1183080673217773,10.733006743998448,generated_images_pareto/sdxl-base/steps30_cfg1.0/prompt_0.png
+sdxl-base,30,1.0,1,A portrait of a warrior with glowing eyes,3.6910829544067383,-1.990242600440979,12.023119888223492,generated_images_pareto/sdxl-base/steps30_cfg1.0/prompt_1.png
+sdxl-base,30,1.0,2,A serene landscape with a mountain lake at sunset,3.698007106781006,-1.2103933095932007,22.96314667510126,generated_images_pareto/sdxl-base/steps30_cfg1.0/prompt_2.png
+sdxl-base,30,1.0,3,A cute astronaut cat floating in space,3.6966607570648193,-1.7760896682739258,14.478665274020242,generated_images_pareto/sdxl-base/steps30_cfg1.0/prompt_3.png
+sdxl-base,30,1.0,4,A delicious plate of sushi with intricate details,3.7059078216552734,-2.2833173274993896,9.251406943984847,generated_images_pareto/sdxl-base/steps30_cfg1.0/prompt_4.png
+sdxl-base,50,1.0,0,A futuristic city with flying cars and neon lights,5.8509416580200195,-2.0391347408294678,11.515486760352434,generated_images_pareto/sdxl-base/steps50_cfg1.0/prompt_0.png
+sdxl-base,50,1.0,1,A portrait of a warrior with glowing eyes,5.850686073303223,-1.7756935358047485,14.48357101425575,generated_images_pareto/sdxl-base/steps50_cfg1.0/prompt_1.png
+sdxl-base,50,1.0,2,A serene landscape with a mountain lake at sunset,5.856822490692139,-0.8545852899551392,29.847187377597603,generated_images_pareto/sdxl-base/steps50_cfg1.0/prompt_2.png
+sdxl-base,50,1.0,3,A cute astronaut cat floating in space,5.866739511489868,0.09364372491836548,52.33938383931923,generated_images_pareto/sdxl-base/steps50_cfg1.0/prompt_3.png
+sdxl-base,50,1.0,4,A delicious plate of sushi with intricate details,5.871234655380249,-2.2830841541290283,9.253364742072538,generated_images_pareto/sdxl-base/steps50_cfg1.0/prompt_4.png
+sdxl-base,5,7.5,0,A futuristic city with flying cars and neon lights,1.4577710628509521,-0.3055707812309265,42.419622745102224,generated_images_pareto/sdxl-base/steps5_cfg7.5/prompt_0.png
+sdxl-base,5,7.5,1,A portrait of a warrior with glowing eyes,1.4527311325073242,-2.112581729888916,10.787994461465443,generated_images_pareto/sdxl-base/steps5_cfg7.5/prompt_1.png
+sdxl-base,5,7.5,2,A serene landscape with a mountain lake at sunset,1.4526875019073486,-1.97943913936615,12.137863865854147,generated_images_pareto/sdxl-base/steps5_cfg7.5/prompt_2.png
+sdxl-base,5,7.5,3,A cute astronaut cat floating in space,1.4514472484588623,-2.1414272785186768,10.513503309507767,generated_images_pareto/sdxl-base/steps5_cfg7.5/prompt_3.png
+sdxl-base,5,7.5,4,A delicious plate of sushi with intricate details,1.4516563415527344,-2.2695200443267822,9.367895406781878,generated_images_pareto/sdxl-base/steps5_cfg7.5/prompt_4.png
+sdxl-base,10,7.5,0,A futuristic city with flying cars and neon lights,2.438088893890381,0.8895630240440369,70.87999878378727,generated_images_pareto/sdxl-base/steps10_cfg7.5/prompt_0.png
+sdxl-base,10,7.5,1,A portrait of a warrior with glowing eyes,2.4377682209014893,1.6119858026504517,83.36869064946849,generated_images_pareto/sdxl-base/steps10_cfg7.5/prompt_1.png
+sdxl-base,10,7.5,2,A serene landscape with a mountain lake at sunset,2.437361717224121,0.8838164210319519,70.76124525913028,generated_images_pareto/sdxl-base/steps10_cfg7.5/prompt_2.png
+sdxl-base,10,7.5,3,A cute astronaut cat floating in space,2.4384610652923584,1.7888751029968262,85.6789305481736,generated_images_pareto/sdxl-base/steps10_cfg7.5/prompt_3.png
+sdxl-base,10,7.5,4,A delicious plate of sushi with intricate details,2.4394097328186035,-2.0755116939544678,11.14998378004452,generated_images_pareto/sdxl-base/steps10_cfg7.5/prompt_4.png
+sdxl-base,15,7.5,0,A futuristic city with flying cars and neon lights,3.423614501953125,0.35131341218948364,58.693604167630696,generated_images_pareto/sdxl-base/steps15_cfg7.5/prompt_0.png
+sdxl-base,15,7.5,1,A portrait of a warrior with glowing eyes,3.4233450889587402,0.2695063650608063,56.69717142962495,generated_images_pareto/sdxl-base/steps15_cfg7.5/prompt_1.png
+sdxl-base,15,7.5,2,A serene landscape with a mountain lake at sunset,3.422893762588501,0.9599224328994751,72.31062746298137,generated_images_pareto/sdxl-base/steps15_cfg7.5/prompt_2.png
+sdxl-base,15,7.5,3,A cute astronaut cat floating in space,3.424621343612671,1.8671300411224365,86.61258499227975,generated_images_pareto/sdxl-base/steps15_cfg7.5/prompt_3.png
+sdxl-base,15,7.5,4,A delicious plate of sushi with intricate details,3.424663782119751,-1.934768795967102,12.6223685402747,generated_images_pareto/sdxl-base/steps15_cfg7.5/prompt_4.png
+sdxl-base,20,7.5,0,A futuristic city with flying cars and neon lights,4.411632537841797,-0.38908329606056213,40.39379979780932,generated_images_pareto/sdxl-base/steps20_cfg7.5/prompt_0.png
+sdxl-base,20,7.5,1,A portrait of a warrior with glowing eyes,4.4078264236450195,1.8605202436447144,86.53575751562647,generated_images_pareto/sdxl-base/steps20_cfg7.5/prompt_1.png
+sdxl-base,20,7.5,2,A serene landscape with a mountain lake at sunset,4.410840272903442,0.8746556639671326,70.5713520525017,generated_images_pareto/sdxl-base/steps20_cfg7.5/prompt_2.png
+sdxl-base,20,7.5,3,A cute astronaut cat floating in space,4.4167869091033936,1.8099251985549927,85.93528335917668,generated_images_pareto/sdxl-base/steps20_cfg7.5/prompt_3.png
+sdxl-base,20,7.5,4,A delicious plate of sushi with intricate details,4.419980525970459,-1.8448829650878906,13.647481572481835,generated_images_pareto/sdxl-base/steps20_cfg7.5/prompt_4.png
+sdxl-base,30,7.5,0,A futuristic city with flying cars and neon lights,6.3830273151397705,0.3473946452140808,58.59856449178478,generated_images_pareto/sdxl-base/steps30_cfg7.5/prompt_0.png
+sdxl-base,30,7.5,1,A portrait of a warrior with glowing eyes,6.386362791061401,1.8821176290512085,86.7854172399105,generated_images_pareto/sdxl-base/steps30_cfg7.5/prompt_1.png
+sdxl-base,30,7.5,2,A serene landscape with a mountain lake at sunset,6.393433094024658,0.9993858337402344,73.09378090799252,generated_images_pareto/sdxl-base/steps30_cfg7.5/prompt_2.png
+sdxl-base,30,7.5,3,A cute astronaut cat floating in space,6.399593353271484,1.8501529693603516,86.41450623453726,generated_images_pareto/sdxl-base/steps30_cfg7.5/prompt_3.png
+sdxl-base,30,7.5,4,A delicious plate of sushi with intricate details,6.404130935668945,-1.9781779050827026,12.151320832258003,generated_images_pareto/sdxl-base/steps30_cfg7.5/prompt_4.png
+sdxl-base,50,7.5,0,A futuristic city with flying cars and neon lights,10.363107442855835,1.900589108467102,86.99581865582843,generated_images_pareto/sdxl-base/steps50_cfg7.5/prompt_0.png
+sdxl-base,50,7.5,1,A portrait of a warrior with glowing eyes,10.379130125045776,1.8717533349990845,86.66610226124115,generated_images_pareto/sdxl-base/steps50_cfg7.5/prompt_1.png
+sdxl-base,50,7.5,2,A serene landscape with a mountain lake at sunset,10.397714376449585,0.9898449778556824,72.90573014857961,generated_images_pareto/sdxl-base/steps50_cfg7.5/prompt_2.png
+sdxl-base,50,7.5,3,A cute astronaut cat floating in space,10.412272691726685,1.8274214267730713,86.14542587432142,generated_images_pareto/sdxl-base/steps50_cfg7.5/prompt_3.png
+sdxl-base,50,7.5,4,A delicious plate of sushi with intricate details,10.421087980270386,-1.9523086547851562,12.430184100809976,generated_images_pareto/sdxl-base/steps50_cfg7.5/prompt_4.png
+sdxl-turbo,1,0.0,0,A futuristic city with flying cars and neon lights,0.20314574241638184,1.9121615886688232,87.12617963866244,generated_images_pareto/sdxl-turbo/steps1_cfg0.0/prompt_0.png
+sdxl-turbo,1,0.0,1,A portrait of a warrior with glowing eyes,0.20287537574768066,1.776747703552246,85.52948084326475,generated_images_pareto/sdxl-turbo/steps1_cfg0.0/prompt_1.png
+sdxl-turbo,1,0.0,2,A serene landscape with a mountain lake at sunset,0.20223307609558105,0.9913090467453003,72.93464060391189,generated_images_pareto/sdxl-turbo/steps1_cfg0.0/prompt_2.png
+sdxl-turbo,1,0.0,3,A cute astronaut cat floating in space,0.20240306854248047,1.964832067489624,87.70549422232384,generated_images_pareto/sdxl-turbo/steps1_cfg0.0/prompt_3.png
+sdxl-turbo,1,0.0,4,A delicious plate of sushi with intricate details,0.2035989761352539,-0.665520191192627,33.950066952886395,generated_images_pareto/sdxl-turbo/steps1_cfg0.0/prompt_4.png
+sdxl-turbo,2,0.0,0,A futuristic city with flying cars and neon lights,0.2741670608520508,1.931079626083374,87.33688700047543,generated_images_pareto/sdxl-turbo/steps2_cfg0.0/prompt_0.png
+sdxl-turbo,2,0.0,1,A portrait of a warrior with glowing eyes,0.27028393745422363,1.7503052949905396,85.19913044515519,generated_images_pareto/sdxl-turbo/steps2_cfg0.0/prompt_1.png
+sdxl-turbo,2,0.0,2,A serene landscape with a mountain lake at sunset,0.2698495388031006,1.039848804473877,73.88208317519694,generated_images_pareto/sdxl-turbo/steps2_cfg0.0/prompt_2.png
+sdxl-turbo,2,0.0,3,A cute astronaut cat floating in space,0.27199554443359375,1.9351993799209595,87.38237966043347,generated_images_pareto/sdxl-turbo/steps2_cfg0.0/prompt_3.png
+sdxl-turbo,2,0.0,4,A delicious plate of sushi with intricate details,0.2696826457977295,-0.4055257737636566,39.99854403310135,generated_images_pareto/sdxl-turbo/steps2_cfg0.0/prompt_4.png
+sdxl-turbo,4,0.0,0,A futuristic city with flying cars and neon lights,0.42746806144714355,1.9306014776229858,87.33159794060059,generated_images_pareto/sdxl-turbo/steps4_cfg0.0/prompt_0.png
+sdxl-turbo,4,0.0,1,A portrait of a warrior with glowing eyes,0.4214894771575928,1.8035107851028442,85.85757635283471,generated_images_pareto/sdxl-turbo/steps4_cfg0.0/prompt_1.png
+sdxl-turbo,4,0.0,2,A serene landscape with a mountain lake at sunset,0.41193294525146484,1.215628743171692,77.12933747094306,generated_images_pareto/sdxl-turbo/steps4_cfg0.0/prompt_2.png
+sdxl-turbo,4,0.0,3,A cute astronaut cat floating in space,0.4118986129760742,1.8912359476089478,86.88963882996033,generated_images_pareto/sdxl-turbo/steps4_cfg0.0/prompt_3.png
+sdxl-turbo,4,0.0,4,A delicious plate of sushi with intricate details,0.4150733947753906,0.1302686631679535,53.25211886176604,generated_images_pareto/sdxl-turbo/steps4_cfg0.0/prompt_4.png
+sdxl-turbo,8,0.0,0,A futuristic city with flying cars and neon lights,0.6915826797485352,1.817297339439392,86.02415130737195,generated_images_pareto/sdxl-turbo/steps8_cfg0.0/prompt_0.png
+sdxl-turbo,8,0.0,1,A portrait of a warrior with glowing eyes,0.6853950023651123,1.8180352449417114,86.03302049587298,generated_images_pareto/sdxl-turbo/steps8_cfg0.0/prompt_1.png
+sdxl-turbo,8,0.0,2,A serene landscape with a mountain lake at sunset,0.67427659034729,1.2069931030273438,76.9766480904124,generated_images_pareto/sdxl-turbo/steps8_cfg0.0/prompt_2.png
+sdxl-turbo,8,0.0,3,A cute astronaut cat floating in space,0.6762828826904297,1.832931399345398,86.21105697101079,generated_images_pareto/sdxl-turbo/steps8_cfg0.0/prompt_3.png
+sdxl-turbo,8,0.0,4,A delicious plate of sushi with intricate details,0.6706600189208984,-0.0451139472424984,48.87234256956261,generated_images_pareto/sdxl-turbo/steps8_cfg0.0/prompt_4.png
+sdxl-turbo,10,0.0,0,A futuristic city with flying cars and neon lights,0.8093459606170654,1.9026453495025635,87.01906341297378,generated_images_pareto/sdxl-turbo/steps10_cfg0.0/prompt_0.png
+sdxl-turbo,10,0.0,1,A portrait of a warrior with glowing eyes,0.8068943023681641,1.6351499557495117,83.68739102479702,generated_images_pareto/sdxl-turbo/steps10_cfg0.0/prompt_1.png
+sdxl-turbo,10,0.0,2,A serene landscape with a mountain lake at sunset,0.8060469627380371,1.1377557516098022,75.7267354047835,generated_images_pareto/sdxl-turbo/steps10_cfg0.0/prompt_2.png
+sdxl-turbo,10,0.0,3,A cute astronaut cat floating in space,0.8052937984466553,1.7882360219955444,85.67108714719625,generated_images_pareto/sdxl-turbo/steps10_cfg0.0/prompt_3.png
+sdxl-turbo,10,0.0,4,A delicious plate of sushi with intricate details,0.8084769248962402,-0.40181270241737366,40.08768966692068,generated_images_pareto/sdxl-turbo/steps10_cfg0.0/prompt_4.png

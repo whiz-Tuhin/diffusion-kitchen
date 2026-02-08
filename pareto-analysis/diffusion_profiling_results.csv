@@ -1,0 +1,3 @@
+Model,Model ID,Params (B),Avg Latency (s),Avg CLIP Score,Steps
+sdxl-base,stabilityai/stable-diffusion-xl-base-1.0,2.567463684,6.3016932010650635,31.558927536010742,30
+sdxl-turbo,stabilityai/sdxl-turbo,2.567463684,0.2670102119445801,31.972217559814453,1

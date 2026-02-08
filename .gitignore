@@ -1,0 +1,25 @@
+# Generated images (large, reproducible)
+**/generated_images*/
+**/quality_images*/
+**/generated_images_sdxl*/
+**/generated_images_sdxl_turbo*/
+
+# Profiling outputs - keep CSVs and plots, ignore raw images
+batch-profiling/profiling_outputs/generated_images_*
+batch-profiling/profiling_outputs/quality_images_*
+batch-profiling/outputs/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Tokens / secrets
+*.token
+.env
+
+# Logs
+*.log
+
+# OS
+.DS_Store
